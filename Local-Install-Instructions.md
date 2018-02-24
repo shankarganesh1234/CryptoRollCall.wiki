@@ -7,3 +7,7 @@
   npm cache --force clean
   
   npm install --update-binary --no-shrinkwrap
+* Run angular build - ng b
+* Start lite server - ng s
+
+The application should be accessible at http://localhost:4200
