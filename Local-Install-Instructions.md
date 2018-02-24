@@ -8,6 +8,6 @@
   
   npm install --update-binary --no-shrinkwrap
 * Run angular build - ng b
-* Start lite server - ng s
+* Start lite server - ng s --proxy-config proxy.config.json
 
 The application should be accessible at http://localhost:4200
