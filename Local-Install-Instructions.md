@@ -10,4 +10,6 @@
 * Run angular build - ng b
 * Start lite server - ng s --proxy-config proxy.config.json
 
+For production build, use : ng build --prod --aot=false
+
 The application should be accessible at http://localhost:4200
